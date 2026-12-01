@@ -1,0 +1,752 @@
+
+/* =====================================
+   HEMANTH KUMAR - PORTFOLIO CSS
+===================================== */
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --orange: #ff6b00;
+    --black: #080808;
+    --dark: #111111;
+    --light: #ffffff;
+    --gray: #bdbdbd;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--black);
+    color: var(--light);
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.section {
+    padding: 100px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 55px;
+    font-weight: 700;
+}
+
+.section-title span,
+.home-content h1,
+.logo span,
+.thankyou span {
+    color: var(--orange);
+}
+
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: var(--orange);
+    color: white;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: var(--orange);
+    transform: translateY(-4px);
+}
+
+
+/* =====================================
+   HEADER / NAVBAR
+===================================== */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(8, 8, 8, 0.95);
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 107, 0, 0.2);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar a {
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--orange);
+}
+
+.menu-btn {
+    display: none;
+    font-size: 28px;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   HOME SECTION
+===================================== */
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding-top: 140px;
+}
+
+.home-content {
+    max-width: 650px;
+}
+
+.home-content h3 {
+    font-size: 25px;
+    color: var(--gray);
+    margin-bottom: 10px;
+}
+
+.home-content h1 {
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.home-content h2 {
+    font-size: 19px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.home-content p {
+    color: var(--gray);
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.home-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-pic {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--orange);
+    box-shadow: 0 0 35px rgba(255, 107, 0, 0.3);
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about {
+    background: var(--dark);
+}
+
+.about-content {
+    max-width: 850px;
+    margin: auto;
+    padding: 35px;
+    background: #181818;
+    border-left: 4px solid var(--orange);
+    border-radius: 12px;
+}
+
+.about-content h3 {
+    color: var(--orange);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: var(--gray);
+    font-size: 16px;
+    line-height: 2;
+}
+
+
+/* =====================================
+   EDUCATION SECTION
+===================================== */
+
+.education-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.education-card {
+    background: var(--dark);
+    padding: 30px;
+    border-radius: 15px;
+    border-bottom: 4px solid var(--orange);
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(255, 107, 0, 0.15);
+}
+
+.education-card h3 {
+    font-size: 20px;
+    color: var(--orange);
+    margin-bottom: 12px;
+}
+
+.education-card h4 {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    color: var(--gray);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   SKILLS SECTION
+===================================== */
+
+.skills {
+    background: var(--dark);
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.skill-card {
+    background: #181818;
+    padding: 35px;
+    border-radius: 15px;
+    border-left: 4px solid var(--orange);
+}
+
+.skill-card h3 {
+    color: var(--orange);
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.skill-card p {
+    display: inline-block;
+    background: #292929;
+    padding: 10px 18px;
+    margin: 6px;
+    border-radius: 25px;
+    color: var(--light);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skill-card p:hover {
+    background: var(--orange);
+    transform: translateY(-3px);
+}
+
+
+/* =====================================
+   PROJECTS SECTION
+===================================== */
+
+.projects-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.project-card {
+    background: var(--dark);
+    padding: 40px;
+    border-radius: 15px;
+    border-left: 4px solid var(--orange);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(255, 107, 0, 0.15);
+}
+
+.project-card h3 {
+    color: var(--orange);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: var(--gray);
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   INTERESTS SECTION
+===================================== */
+
+.interests {
+    background: var(--dark);
+}
+
+.interests-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.interest-card {
+    background: #181818;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 12px;
+    border-bottom: 3px solid var(--orange);
+    transition: 0.3s;
+}
+
+.interest-card:hover {
+    transform: translateY(-8px);
+    background: var(--orange);
+}
+
+.interest-card h3 {
+    font-size: 16px;
+}
+
+
+/* =====================================
+   GOAL & VISION SECTION
+===================================== */
+
+.goals {
+    background: #080808;
+}
+
+/* Goal and Vision Cards */
+
+.goal-slide,
+.vision-slide {
+    max-width: 950px;
+    margin: 0 auto 35px;
+    padding: 40px;
+    background: linear-gradient(145deg, #181818, #101010);
+    border: 1px solid rgba(255, 107, 0, 0.25);
+    border-left: 5px solid var(--orange);
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.goal-slide:hover,
+.vision-slide:hover {
+    transform: translateY(-5px);
+    border-color: var(--orange);
+}
+
+/* Goal and Vision Heading */
+
+.goal-heading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.goal-number {
+    min-width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--orange);
+    color: white;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.goal-heading h3 {
+    color: var(--orange);
+    font-size: 27px;
+}
+
+/* Goal and Vision Paragraph */
+
+.goal-slide p,
+.vision-slide p {
+    color: var(--gray);
+    font-size: 15px;
+    line-height: 2;
+}
+
+/* Target Companies Heading */
+
+.companies-heading {
+    margin: 35px 0 18px;
+    color: white;
+    font-size: 20px;
+}
+
+/* Company List */
+
+.company-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Individual Company Row */
+
+.company-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 75px;
+    padding: 15px 20px;
+    background: #222222;
+    border: 1px solid rgba(255, 107, 0, 0.2);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.company-item:hover {
+    background: #2b1a10;
+    border-color: var(--orange);
+    transform: translateX(8px);
+}
+
+/* Company Logos */
+
+.company-item img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+/* Company Names */
+
+.company-item span {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+/* Vision Card */
+
+.vision-slide {
+    margin-top: 35px;
+}
+
+
+/* =====================================
+   CONTACT SECTION
+===================================== */
+
+.contact {
+    background: var(--dark);
+}
+
+.contact-content {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+    background: #181818;
+    border-radius: 15px;
+    border-left: 4px solid var(--orange);
+}
+
+.contact-content p {
+    margin: 15px 0;
+    color: var(--gray);
+    overflow-wrap: anywhere;
+}
+
+.contact-content strong {
+    color: white;
+}
+
+.contact-content a {
+    color: var(--orange);
+    transition: 0.3s;
+}
+
+.contact-content a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   THANK YOU SECTION
+===================================== */
+
+.thankyou {
+    text-align: center;
+    padding: 90px 8%;
+}
+
+.thankyou h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.thankyou p {
+    color: var(--gray);
+    line-height: 2;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background: #050505;
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 1px solid rgba(255, 107, 0, 0.2);
+}
+
+.footer p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLETS
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .header {
+        padding: 18px 5%;
+    }
+
+    .section {
+        padding: 90px 5%;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    .home-content h1 {
+        font-size: 42px;
+    }
+
+    .profile-pic {
+        width: 250px;
+        height: 250px;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - MOBILE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 18px 6%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .navbar {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #111111;
+        flex-direction: column;
+        align-items: center;
+        padding: 25px 0;
+        gap: 20px;
+        border-top: 1px solid rgba(255, 107, 0, 0.2);
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .navbar a {
+        font-size: 15px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: center;
+        padding-top: 130px;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .home-content h2 {
+        font-size: 15px;
+    }
+
+    .profile-pic {
+        width: 220px;
+        height: 220px;
+    }
+
+    .education-container {
+        grid-template-columns: 1fr;
+    }
+
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .interests-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .goals-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .thankyou h2 {
+        font-size: 38px;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - SMALL PHONES
+===================================== */
+
+@media (max-width: 480px) {
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .home-content h2 {
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+
+    .profile-pic {
+        width: 190px;
+        height: 190px;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .about-content,
+    .education-card,
+    .skill-card,
+    .project-card,
+    .goal-card,
+    .contact-content,
+    .goal-slide,
+    .vision-slide {
+        padding: 25px;
+    }
+
+    .interests-container {
+        grid-template-columns: 1fr;
+    }
+
+    .goal-heading h3 {
+        font-size: 23px;
+    }
+
+    .company-item {
+        gap: 14px;
+        padding: 13px;
+    }
+
+    .company-item img {
+        width: 34px;
+        height: 34px;
+    }
+
+    .company-item span {
+        font-size: 14px;
+    }
+
+    .thankyou h2 {
+        font-size: 32px;
+    }
+
+}
